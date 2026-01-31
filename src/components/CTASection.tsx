@@ -2,11 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Zap } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
-<<<<<<< HEAD
 const CALENDLY_URL = "https://calendly.com/kevf317";
-=======
-const CALENDLY_URL = "https://calendly.com"; // Replace with actual Calendly link
->>>>>>> 8c795cb65e706544dc7f37d26e1f49e65e8bb56d
 
 const CTASection = () => {
   const { ref, isVisible } = useScrollAnimation({ threshold: 0.2 });

@@ -16,10 +16,7 @@ const expertise = [
   "Funnel Development",
   "Email & SMS Campaigns",
   "Lead Qualification Systems",
-<<<<<<< HEAD
   "n8n Integrations",
-=======
->>>>>>> 8c795cb65e706544dc7f37d26e1f49e65e8bb56d
 ];
 
 const AboutSection = () => {
@@ -103,12 +100,8 @@ const AboutSection = () => {
                 I'm Kevin, a Go High Level Specialist focused on building automated CRM systems that help businesses capture, nurture, and convert leads without manual work.
               </p>
               <p>
-<<<<<<< HEAD
                 I specialize in funnels, workflows, email & SMS automation, AI systems, and CRM
                 optimization — built on Go High Level with powerful n8n automations.
-=======
-                I specialize in funnels, workflows, email & SMS automation, AI systems, and CRM optimization — all inside Go High Level.
->>>>>>> 8c795cb65e706544dc7f37d26e1f49e65e8bb56d
               </p>
             </div>
 

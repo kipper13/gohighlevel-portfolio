@@ -1,5 +1,4 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-<<<<<<< HEAD
 import { Button } from "@/components/ui/button";
 import {
   Dialog,
@@ -10,9 +9,6 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import { ExternalLink, Users, CalendarCheck, Mail, Bot, Zap } from "lucide-react";
-=======
-import { ExternalLink, Users, CalendarCheck, Mail, Bot } from "lucide-react";
->>>>>>> 8c795cb65e706544dc7f37d26e1f49e65e8bb56d
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 const showcaseItems = [
@@ -40,7 +36,6 @@ const showcaseItems = [
     description: "AI-powered conversation flows that qualify leads and answer questions 24/7.",
     preview: "AI Chat → Qualify → Route",
   },
-<<<<<<< HEAD
   {
     icon: Zap,
     title: "n8n Integrations",
@@ -179,8 +174,6 @@ const n8nWorkflows = [
     description: "Nightly export of key CRM data to a data warehouse or spreadsheet for reporting.",
     url: "https://example.com/n8n-crm-backup-reporting",
   },
-=======
->>>>>>> 8c795cb65e706544dc7f37d26e1f49e65e8bb56d
 ];
 
 const ShowcaseSection = () => {
@@ -208,7 +201,6 @@ const ShowcaseSection = () => {
 
         {/* Showcase Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-<<<<<<< HEAD
           {showcaseItems.map((item, index) => {
             const card = (
               <Card
@@ -514,49 +506,6 @@ const ShowcaseSection = () => {
 
             return card;
           })}
-=======
-          {showcaseItems.map((item, index) => (
-            <Card
-              key={item.title}
-              className={`bg-card/50 border-border hover:border-primary/60 transition-all duration-500 overflow-hidden group cursor-pointer hover:-translate-y-2 hover:shadow-[0_20px_50px_-15px_hsl(var(--primary)/0.3)] relative ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'}`}
-              style={{ transitionDelay: `${index * 100}ms` }}
-            >
-              {/* Glow overlay on hover */}
-              <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none bg-gradient-to-br from-primary/5 via-transparent to-accent/5" />
-              
-              {/* Preview Area */}
-              <div className="h-40 bg-gradient-to-br from-primary/10 via-secondary/20 to-accent/10 flex items-center justify-center border-b border-border relative overflow-hidden">
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,hsl(var(--primary)/0.1)_0%,transparent_70%)] group-hover:bg-[radial-gradient(circle_at_center,hsl(var(--primary)/0.25)_0%,transparent_70%)] transition-all duration-500" />
-                
-                {/* Animated pulse ring */}
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-32 h-32 rounded-full border border-primary/20 group-hover:border-primary/40 group-hover:scale-150 transition-all duration-700 opacity-0 group-hover:opacity-100" />
-                </div>
-                
-                <div className="flex items-center gap-2 text-muted-foreground group-hover:text-foreground text-sm font-mono bg-background/50 group-hover:bg-background/70 px-4 py-2 rounded-full backdrop-blur-sm transition-all duration-300 relative z-10">
-                  {item.preview}
-                </div>
-                <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-all duration-300 group-hover:translate-x-0 translate-x-2">
-                  <ExternalLink className="w-5 h-5 text-primary" />
-                </div>
-              </div>
-
-              <CardHeader className="relative z-10">
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-lg bg-primary/10 group-hover:bg-primary/20 flex items-center justify-center transition-all duration-300 group-hover:scale-110 group-hover:shadow-[0_0_20px_hsl(var(--primary)/0.3)]">
-                    <item.icon className="w-5 h-5 text-primary group-hover:scale-110 transition-transform duration-300" />
-                  </div>
-                  <CardTitle className="text-lg text-foreground group-hover:text-primary transition-colors duration-300">{item.title}</CardTitle>
-                </div>
-              </CardHeader>
-              <CardContent className="relative z-10">
-                <CardDescription className="text-muted-foreground text-base leading-relaxed group-hover:text-muted-foreground/90 transition-colors duration-300">
-                  {item.description}
-                </CardDescription>
-              </CardContent>
-            </Card>
-          ))}
->>>>>>> 8c795cb65e706544dc7f37d26e1f49e65e8bb56d
         </div>
       </div>
     </section>

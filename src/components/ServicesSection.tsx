@@ -28,15 +28,12 @@ const services = [
     title: "AI Workflows",
     description: "AI-powered chat, lead qualification, and automated responses.",
   },
-<<<<<<< HEAD
   {
     icon: Zap,
     title: "n8n Integrations",
     description:
       "Connect Go High Level with your favorite tools using custom n8n automations.",
   },
-=======
->>>>>>> 8c795cb65e706544dc7f37d26e1f49e65e8bb56d
 ];
 
 const ServicesSection = () => {

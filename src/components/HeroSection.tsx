@@ -1,10 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Sparkles } from "lucide-react";
-<<<<<<< HEAD
 const CALENDLY_URL = "https://calendly.com/kevf317";
-=======
-const CALENDLY_URL = "https://calendly.com"; // Replace with actual Calendly link
->>>>>>> 8c795cb65e706544dc7f37d26e1f49e65e8bb56d
 
 const HeroSection = () => {
   const scrollToSystems = () => {
@@ -37,7 +33,7 @@ const HeroSection = () => {
           </div>
 
           {/* Main Headline */}
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 animate-fade-in opacity-0" style={{
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 animate-fade-in" style={{
           animationDelay: "0.2s"
         }}>
             Go High Level
@@ -45,28 +41,21 @@ const HeroSection = () => {
           </h1>
 
           {/* Subheadline */}
-<<<<<<< HEAD
           <p
-            className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed animate-fade-in opacity-0"
+            className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed animate-fade-in"
             style={{
               animationDelay: "0.4s",
             }}
           >
             Building automated CRM systems, funnels, and AI workflows that turn leads into paying
             clients — powered by Go High Level and n8n.
-=======
-          <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed animate-fade-in opacity-0" style={{
-          animationDelay: "0.4s"
-        }}>
-            Building automated CRM systems, funnels, and AI workflows that turn leads into paying clients — all inside Go High Level.
->>>>>>> 8c795cb65e706544dc7f37d26e1f49e65e8bb56d
           </p>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-in opacity-0" style={{
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-in" style={{
           animationDelay: "0.6s"
         }}>
-            <Button onClick={scrollToSystems} size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-6 text-lg glow-primary transition-all hover:scale-105">
+            <Button onClick={scrollToSystems} size="lg" className="bg-primary hover:bg-primary/90 text-foreground font-semibold px-8 py-6 text-lg glow-primary transition-all hover:scale-105">
               View My Systems
               <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
