@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<!-- saved from url=(1439)https://js.stripe.com/v3/elements-inner-payment-b8dc88e2e1dd89bdc597aa9a68e7fefd.html#__shared_params__[version]=v3&__shared_params__[light_experiment_assignments]=%7B%22token%22%3A%222685909d-b3d4-4077-a62c-51c5e68be2da%22%2C%22assignments%22%3A%7B%22elements_generic_skeleton_loader_v2%22%3A%22control%22%7D%7D&wait=false&rtl=false&publicOptions[fields][billingDetails][name]=never&publicOptions[fields][billingDetails][phone]=never&publicOptions[fields][billingDetails][email]=never&publicOptions[fields][billingDetails][address][country]=never&publicOptions[fields][billingDetails][address][postalCode]=never&publicOptions[fields][billingDetails][address][state]=auto&publicOptions[fields][billingDetails][address][city]=auto&publicOptions[fields][billingDetails][address][line1]=auto&publicOptions[fields][billingDetails][address][line2]=auto&publicOptions[layout][type]=accordion&publicOptions[layout][radios]=true&publicOptions[layout][spacedAccordionItems]=true&publicOptions[layout][defaultCollapsed]=false&elementsInitSource=stripe.elements&elementId=payment-79559919-7ecc-4e80-a2e4-8fa131854134&componentName=payment&keyMode=test&apiKey=pk_test_51MUoCdSCFnjNbPwuYakh7T9Nc2DUmDHTYzw5HmZIGkqbv6oAv6TtQWCwLFEA0xI3NRp5jSH1Kt45ieVWfXug4EeI00wlHK8AS9&frameMessagingStrategy=direct&cryptoWalletDetected=false&referrer=https%3A%2F%2Ftemplates.swipepages.com%2Ftravel-workshop-funnel%2Fcheckout&controllerId=__privateStripeController0211 -->
+<html dir="ltr" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="origin-trial" content="AtD0WrnMwAPI4nWWCvreE+vpgPVz45SO/1fG1IZRNpBsdWZOZN6SKr0ynC11KuzrvT903WrEU+N9Ik/RpiCRTAEAAABbeyJvcmlnaW4iOiJodHRwczovL3N0cmlwZS5jb206NDQzIiwiZmVhdHVyZSI6IlRwY2QiLCJleHBpcnkiOjE3MzUzNDM5OTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><script defer="defer" src="./shared-a065ab0e1f0322bd993e2f5abfce1cfb.js.download"></script><script defer="defer" src="./elements-inner-payment-c8a442799ff42e092abc57c319baf9fe.js.download"></script><link href="./elements-inner-payment-331768d3f27dae4befda60c96104723e.css" rel="stylesheet"><style></style><title>Secure payment input frame</title><style>
+:root {
+  --accessibleColorOnColorPrimary: #ffffff;
+  --p-colorPrimaryHover: #0b81fa;
+  --p-colorPrimaryActive: #228cfa;
+  --p-colorPrimaryAlpha20: hsla(210, 96%, 45%, 25%);
+  --p-colorPrimaryAlpha40: hsla(210, 96%, 45%, 40%);
+  --p-colorPrimaryAlpha50: hsla(210, 96%, 45%, 50%);
+  --p-colorPrimaryDisabled: #d9d9d9;
+  --p-colorPrimaryDisabledText: #8d8d8d;
+  --accessibleColorOnColorBackground: #30313d;
+  --p-colorBackgroundDivider: #f2f2f2;
+  --p-colorBackgroundDisabled: #f2f2f2;
+  --p-colorBackgroundDisabledDeemphasize05: #e6e6e6;
+  --p-colorBackgroundDeemphasize03: #f7f7f7;
+  --p-colorBackgroundDeemphasize05: #f2f2f2;
+  --p-colorBackgroundDeemphasize10: #e6e6e6;
+  --p-colorBackgroundDeemphasize15: #d9d9d9;
+  --p-colorBackgroundDeemphasize20: #cccccc;
+  --p-colorBackgroundLightenAbsolute05: #ffffff;
+  --p-colorBackgroundContrastAlpha05: rgba(0, 0, 0, 0.05);
+  --p-colorBackgroundContrastAlpha08: rgba(0, 0, 0, 0.08);
+  --p-colorBackgroundContrastAlpha30: rgba(0, 0, 0, 0.3);
+  --colorTextSecondary: #6d6e78;
+  --colorTextPlaceholder: #757680;
+  --accessibleColorOnColorSuccess: #fff;
+  --accessibleColorOnColorDanger: #fff;
+  --accessibleColorOnColorWarning: #30313d;
+  --p-linkProtectionsBadgeBackground: #1d3944;
+  --p-linkProtectionsBadgeColor: #fff;
+  --fontFamily: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  --fontSmooth: always;
+  --fontVariantLigatures: normal;
+  --fontVariationSettings: normal;
+  --fontLineHeight: 1.45;
+  --fontSizeBase: 1rem;
+  --fontSizeSm: 0.93rem;
+  --fontSizeXs: 0.875rem;
+  --fontSize2Xs: 0.8125rem;
+  --fontSize3Xs: 0.75rem;
+  --fontSizeLg: 1.0625rem;
+  --fontSizeXl: 1.125rem;
+  --fontSize2Xl: 1.25rem;
+  --fontWeightLight: 300;
+  --fontWeightNormal: 400;
+  --fontWeightMedium: 600;
+  --fontWeightBold: bold;
+  --colorPrimary: #0570de;
+  --colorBackground: #fff;
+  --colorText: #30313d;
+  --colorSuccess: #30b130;
+  --colorDanger: #df1b41;
+  --colorWarning: #f6e6b9;
+  --iconColor: var(--colorTextSecondary);
+  --iconHoverColor: var(--colorText);
+  --iconCheckmarkColor: var(--colorPrimaryText);
+  --iconCardErrorColor: var(--colorDanger);
+  --iconCardCvcColor: var(--iconColor);
+  --iconCardCvcErrorColor: var(--colorDanger);
+  --iconChevronDownColor: var(--iconColor);
+  --iconChevronDownHoverColor: var(--iconHoverColor);
+  --iconCloseColor: var(--iconColor);
+  --iconCloseHoverColor: var(--iconHoverColor);
+  --iconLoadingIndicatorColor: var(--p-colorBackgroundContrastAlpha30);
+  --iconMenuColor: var(--colorPrimary);
+  --iconMenuHoverColor: var(--iconMenuColor);
+  --iconMenuOpenColor: var(--iconMenuColor);
+  --iconPasscodeDeviceColor: var(--iconColor);
+  --iconPasscodeDeviceHoverColor: var(--iconHoverColor);
+  --iconPasscodeDeviceNotificationColor: var(--colorPrimary);
+  --iconRedirectColor: currentColor;
+  --tabIconColor: var(--iconColor);
+  --tabIconHoverColor: var(--colorText);
+  --tabIconSelectedColor: var(--colorPrimary);
+  --tabIconMoreColor: var(--iconColor);
+  --tabIconMoreHoverColor: var(--colorText);
+  --spacingUnit: 0.25rem;
+  --gridRowSpacing: var(--p-spacing3);
+  --gridColumnSpacing: var(--p-spacing3);
+  --tabSpacing: var(--p-spacing1);
+  --pickerItemSpacing: var(--p-spacing2);
+  --accordionItemSpacing: var(--p-spacing2);
+  --borderRadius: 5px;
+  --focusBoxShadow: 0 0 0 3px var(--p-colorPrimaryAlpha20), 0 1px 1px 0 var(--p-colorBackgroundContrastAlpha08);
+  --focusOutline: 0px;
+  --spacingGridRow: var(--gridRowSpacing);
+  --spacingGridColumn: var(--gridColumnSpacing);
+  --spacingTab: var(--tabSpacing);
+  --spacingPickerItem: var(--pickerItemSpacing);
+  --spacingAccordionItem: var(--accordionItemSpacing);
+  --colorPrimaryText: var(--accessibleColorOnColorPrimary);
+  --colorBackgroundText: var(--accessibleColorOnColorBackground);
+  --colorSuccessText: var(--accessibleColorOnColorSuccess);
+  --colorDangerText: var(--accessibleColorOnColorDanger);
+  --colorWarningText: var(--accessibleColorOnColorWarning);
+  --colorIcon: var(--iconColor);
+  --colorIconHover: var(--iconHoverColor);
+  --colorIconCardError: var(--iconCardErrorColor);
+  --colorIconCardCvc: var(--iconCardCvcColor);
+  --colorIconCardCvcError: var(--iconCardCvcErrorColor);
+  --colorIconCheckmark: var(--iconCheckmarkColor);
+  --colorIconChevronDown: var(--iconChevronDownColor);
+  --colorIconChevronDownHover: var(--iconChevronDownHoverColor);
+  --colorIconClose: var(--iconCloseColor);
+  --colorIconCloseHover: var(--iconCloseHoverColor);
+  --colorIconLoadingIndicator: var(--iconLoadingIndicatorColor);
+  --colorIconMenu: var(--iconMenuColor);
+  --colorIconMenuHover: var(--iconMenuHoverColor);
+  --colorIconMenuOpen: var(--iconMenuOpenColor);
+  --colorIconPasscodeDevice: var(--iconPasscodeDeviceColor);
+  --colorIconPasscodeDeviceHover: var(--iconPasscodeDeviceHoverColor);
+  --colorIconPasscodeDeviceNotification: var(--iconPasscodeDeviceNotificationColor);
+  --colorIconRedirect: var(--iconRedirectColor);
+  --colorIconTab: var(--tabIconColor);
+  --colorIconTabHover: var(--tabIconHoverColor);
+  --colorIconTabSelected: var(--tabIconSelectedColor);
+  --colorIconTabMore: var(--tabIconMoreColor);
+  --colorIconTabMoreHover: var(--tabIconMoreHoverColor);
+  --colorLogo: var(--logoColor);
+  --colorLogoTab: var(--tabLogoColor);
+  --colorLogoTabSelected: var(--tabLogoSelectedColor);
+  --colorLogoBlock: var(--blockLogoColor);
+  --p-spacingXs: 1px;
+  --p-spacingSm: 2px;
+  --p-spacing1: 0.25rem;
+  --p-spacing2: 0.5rem;
+  --p-spacing3: 0.75rem;
+  --p-spacing4: 1rem;
+  --p-spacing5: 1.25rem;
+  --p-spacing6: 1.5rem;
+  --p-spacing7: 1.75rem;
+  --p-spacing8: 2rem;
+  --p-spacing9: 2.25rem;
+  --p-spacing10: 2.5rem;
+  --p-inputSpacingX: var(--p-spacing3);
+  --p-inputSpacingY: var(--p-spacing3);
+  --logoColor: light;
+  --p-logoLightDisplay: block;
+  --p-logoDarkDisplay: none;
+  --tabLogoColor: light;
+  --p-logoTabLightDisplay: block;
+  --p-logoTabDarkDisplay: none;
+  --tabLogoSelectedColor: light;
+  --p-logoTabSelectedLightDisplay: block;
+  --p-logoTabSelectedDarkDisplay: none;
+  --blockLogoColor: light;
+  --p-logoBlockLightDisplay: block;
+  --p-logoBlockDarkDisplay: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+  
+
+.Action {
+  padding: var(--p-spacing1) calc(var(--p-spacing1) + var(--p-spacingSm));
+  background-color: transparent;
+  font-size: var(--fontSizeXs);
+  font-weight: var(--fontWeightMedium);
+  color: var(--colorPrimary);
+  border-radius: min(5px, var(--borderRadius), var(--buttonBorderRadius, var(--borderRadius)));
+  transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.Action:hover {
+  background-color: var(--p-colorBackgroundContrastAlpha05);
+}
+
+.Action--tertiary {
+  color: var(--colorText);
+}
+
+.Action--danger {
+  color: var(--colorDanger);
+}
+
+.Action:disabled {
+  color: var(--p-colorPrimaryDisabledText);
+}
+
+.Block {
+  padding: var(--p-spacing3);
+  border-radius: var(--borderRadius);
+  background-color: var(--colorBackground);
+  border: 1px solid var(--p-colorBackgroundDeemphasize10);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02);
+}
+
+.Button {
+  padding: var(--p-spacing3);
+  background-color: var(--colorPrimary);
+  font-weight: var(--fontWeightMedium);
+  color: var(--colorPrimaryText);
+  border-radius: var(--buttonBorderRadius, var(--borderRadius));
+  transition: background 0.15s ease, color 0.15s ease, border 0.15s ease, box-shadow .15s ease;
+}
+
+.Button:hover {
+  background-color: var(--p-colorPrimaryHover);
+}
+
+.Button:active {
+  background-color: var(--p-colorPrimaryActive);
+}
+
+.Button:disabled {
+  background-color: var(--p-colorPrimaryDisabled);
+  color: var(--p-colorPrimaryDisabledText);
+}
+
+.CheckboxInput {
+  background-color: var(--colorBackground);
+  border-radius: min(5px, var(--borderRadius));
+  transition: background 0.15s ease, border 0.15s ease, box-shadow 0.15s ease;
+  border: 1px solid var(--p-colorBackgroundDeemphasize10);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02);
+}
+
+.CheckboxInput--checked {
+  background-color: var(--colorPrimary);
+  border-color: var(--colorPrimary);
+}
+
+.Dropdown {
+  border-radius: var(--borderRadius);
+  border: 1px solid var(--p-colorBackgroundDeemphasize10);
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.04), 0px 10px 24px rgba(0, 0, 0, 0.02);
+}
+
+.DropdownItem {
+  background-color: var(--colorBackground);
+  padding: var(--p-spacing2) var(--p-spacing3);
+}
+
+.Error {
+  margin-top: var(--p-spacing1);
+  color: var(--colorDanger);
+  font-size: var(--fontSizeSm);
+}
+
+.Icon {
+  transition: fill 0.1s ease;
+}
+
+.Input, .p-FauxInput {
+  padding: var(--p-inputSpacingY) var(--p-inputSpacingX);
+  background-color: var(--colorBackground);
+  border-radius: var(--borderRadius);
+  transition: background 0.15s ease, border 0.15s ease, box-shadow 0.15s ease, color 0.15s ease;
+  border: 1px solid var(--p-colorBackgroundDeemphasize10);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02);
+}
+
+.Input--invalid {
+  color: var(--colorDanger);
+  border-color: var(--colorDanger);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02), 0 0 0 1px var(--colorDanger);
+}
+
+.Input::placeholder, .p-Input--placeholder {
+  color: var(--colorTextPlaceholder);
+}
+
+.Input:disabled, .p-Input--disabled {
+  background-color: var(--p-colorBackgroundDisabled);
+  color: var(--colorTextPlaceholder);
+  border-color: var(--p-colorBackgroundDisabledDeemphasize05);
+  box-shadow: none;
+}
+
+.InputCloseIcon {
+  border-radius: min(5px, var(--borderRadius));
+  transition: box-shadow .15s ease;
+}
+
+.CodeInput {
+  border-radius: min(5px, var(--borderRadius));
+}
+
+.Label {
+  margin-bottom: var(--p-spacing1);
+  font-size: var(--fontSizeSm);
+  transition: transform 0.5s cubic-bezier(0.19, 1, 0.22, 1), opacity 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.Label--resting {
+  font-size: var(--fontSizeBase);
+}
+
+.Label--floating {
+  font-size: var(--fontSizeXs);
+  padding-bottom: max(var(--p-spacingSm), var(--p-spacing1));
+  opacity: 0.8;
+}
+
+.Menu {
+  padding: 0.375rem;
+}
+
+.MenuAction {
+  background-color: var(--p-colorBackgroundContrastAlpha05);
+  font-size: var(--fontSizeXs);
+  font-weight: var(--fontWeightMedium);
+  color: var(--colorPrimary);
+  border-radius: min(8px, var(--borderRadius), var(--buttonBorderRadius, var(--borderRadius)));
+  transition: background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.MenuAction--danger {
+  color: var(--colorDanger);
+}
+
+.MenuAction:hover {
+  background-color: var(--p-colorBackgroundContrastAlpha08);
+}
+
+.MenuIcon {
+  border-radius: min(8px, var(--borderRadius));
+  transition: background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.MenuIcon:hover {
+  background-color: var(--p-colorBackgroundContrastAlpha05);
+}
+
+.PasscodeShowIcon {
+  outline-offset: -2px;
+  border-radius: min(5px, var(--borderRadius));
+  transition: box-shadow .15s ease;
+}
+
+.PasscodeCloseIcon {
+  outline-offset: -2px;
+  border-radius: min(5px, var(--borderRadius));
+  transition: box-shadow .15s ease;
+}
+
+.PickerItem {
+  padding: var(--p-spacing3);
+  background-color: var(--colorBackground);
+  border-radius: var(--borderRadius);
+  transition: background 0.15s ease, box-shadow 0.15s ease, border 0.15s ease, color 0.15s ease;
+  border: 1px solid var(--p-colorBackgroundDeemphasize10);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02);
+}
+
+.PickerItem--new {
+  font-size: var(--fontSizeBase);
+  font-weight: var(--fontWeightMedium);
+  color: var(--colorPrimary);
+}
+
+.RedirectText {
+  color: var(--colorTextSecondary);
+}
+
+.Link {
+  color: var(--colorPrimary);
+  border-radius: min(5px, var(--borderRadius));
+  transition: box-shadow .15s ease;
+}
+
+.Link:focus-visible {
+  outline: var(--focusOutline);
+  box-shadow: var(--focusBoxShadow);
+}
+
+.Link:hover {
+  text-decoration: underline;
+}
+
+.RadioIcon {
+  width: 1.2em;
+}
+
+.RadioIconOuter {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 9.375;
+}
+
+.RadioIconInner {
+  r: 21.875px;
+  fill-opacity: 0;
+}
+
+.RadioIconInner--checked {
+  fill-opacity: 1;
+}
+
+.SecondaryLink {
+  color: var(--colorTextSecondary);
+  border-radius: min(5px, var(--borderRadius));
+  transition: box-shadow .15s ease;
+}
+
+.SecondaryLink:hover {
+  text-decoration: underline;
+}
+
+.Switch {
+  background-color: var(--p-colorBackgroundDeemphasize10);
+  border: 1px solid var(--p-colorBackgroundDeemphasize10);
+  transition: border 0.3s ease, background 0.2s ease, box-shadow 0.3s ease;
+}
+
+.Switch--checked {
+  background-color: var(--colorSuccess);
+  border-color: var(--colorSuccess);
+}
+
+.SwitchControl {
+  fill: #fff;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.12), 0px 1px 1px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.Tab {
+  padding: var(--p-spacing3);
+  background-color: var(--colorBackground);
+  border-radius: var(--borderRadius);
+  font-size: var(--fontSizeXs);
+  font-weight: var(--fontWeightMedium);
+  color: var(--colorTextSecondary);
+  transition: background .15s ease, border .15s ease, box-shadow .15s ease;
+  border: 1px solid var(--p-colorBackgroundDeemphasize10);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02);
+}
+
+.Tab--selected {
+  border-color: var(--p-colorPrimary);
+  color: var(--colorPrimary);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02), 0 0 0 1px var(--colorPrimary);
+}
+
+.TabLabel {
+  padding-top: var(--p-spacing1);
+  transition: color .1s ease;
+}
+
+.TermsText {
+  color: var(--colorTextSecondary);
+}
+
+.TermsLink {
+  color: var(--colorTextSecondary);
+  text-decoration: underline;
+  border-radius: min(5px, var(--borderRadius));
+  transition: box-shadow .15s ease;
+}
+
+.AccordionItem {
+  background-color: var(--colorBackground);
+  border: 1px solid var(--p-colorBackgroundDeemphasize10);
+  border-radius: var(--borderRadius);
+  color: var(--colorTextSecondary);
+  font-size: var(--fontSizeXs);
+  font-weight: var(--fontWeightMedium);
+  padding: var(--p-spacing4);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02);
+}
+
+.AccordionItem--selected {
+  color: var(--colorPrimary);
+}
+
+.ToggleItem {
+  background-color: var(--colorBackground);
+  border: 1px solid var(--p-colorBackgroundDeemphasize10);
+  border-radius: var(--borderRadius);
+  padding: var(--p-spacing3);
+  transition: background .15s ease, border .15s ease, box-shadow .15s ease;
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02);
+}
+
+.Action:focus-visible {
+  outline: var(--focusOutline);
+  box-shadow: var(--focusBoxShadow), 0 0 0 1px var(--colorPrimary);
+}
+
+.Button:focus-visible {
+  outline: var(--focusOutline);
+  box-shadow: var(--focusBoxShadow);
+}
+
+.CheckboxInput:focus, .p-CheckboxInput--focused {
+  outline: var(--focusOutline);
+  border-color: var(--colorPrimary);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02), var(--focusBoxShadow);
+}
+
+.DropdownItem--highlight {
+  background-color: var(--p-colorBackgroundDeemphasize03);
+}
+
+.Input:focus, .p-Input--focused {
+  outline: var(--focusOutline);
+  border-color: var(--colorPrimary);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02), var(--focusBoxShadow);
+}
+
+.InputCloseIcon:focus-visible {
+  outline: none;
+  box-shadow: inset 0 0 0 2px var(--p-colorPrimaryAlpha40);
+}
+
+.MenuAction:focus-visible {
+  outline: var(--focusOutline);
+  box-shadow: var(--focusBoxShadow);
+}
+
+.MenuIcon:focus-visible {
+  outline: var(--focusOutline);
+  box-shadow: var(--focusBoxShadow), 0 0 0 1px var(--colorPrimary);
+}
+
+.PasscodeShowIcon:focus-visible {
+  outline: none;
+  box-shadow: inset 0 0 0 2px var(--p-colorPrimaryAlpha40);
+}
+
+.PasscodeCloseIcon:focus-visible {
+  outline: none;
+  box-shadow: inset 0 0 0 2px var(--p-colorPrimaryAlpha40);
+}
+
+.PickerItem:focus-visible {
+  outline: var(--focusOutline);
+  border-color: var(--colorPrimary);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02), var(--focusBoxShadow);
+}
+
+.PickerItem:hover, .p-PickerItem--hovered {
+  background-color: var(--p-colorBackgroundDeemphasize03);
+  border-color: var(--p-colorBackgroundDeemphasize15);
+}
+
+.PickerItem:hover:focus-visible {
+  outline: var(--focusOutline);
+  background-color: var(--p-colorBackgroundDeemphasize03);
+  border-color: var(--p-colorPrimaryAlpha50);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02), var(--focusBoxShadow);
+}
+
+.PickerItem--selected {
+  background-color: var(--colorBackground);
+  border-color: var(--p-colorBackgroundDeemphasize10);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02);
+}
+
+.PickerItem--selected:focus-visible {
+  background-color: var(--colorBackground);
+  border-color: var(--p-colorBackgroundDeemphasize10);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02);
+}
+
+.PickerItem--selected:hover, .p-PickerItem--selectedHovered {
+  background-color: var(--colorBackground);
+  border-color: var(--p-colorBackgroundDeemphasize10);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02);
+}
+
+.PickerItem--highlight {
+  box-shadow: 0 0 0 1px var(--colorPrimary);
+  border-color: var(--colorPrimary);
+}
+
+.PickerItem--highlight:hover, .p-PickerItem--highlightHovered {
+  box-shadow: 0 0 0 1px var(--colorPrimary);
+  border-color: var(--colorPrimary);
+}
+
+.PickerItem--highlight:focus-visible {
+  outline: var(--focusOutline);
+  border-color: var(--colorPrimary);
+  box-shadow: var(--focusBoxShadow), 0 0 0 1px var(--colorPrimary);
+}
+
+.PickerItem--highlight:hover:focus-visible {
+  outline: var(--focusOutline);
+  background-color: var(--p-colorBackgroundDeemphasize03);
+  border-color: var(--colorPrimary);
+  box-shadow: var(--focusBoxShadow), 0 0 0 1px var(--colorPrimary);
+}
+
+.PickerItem--disabled {
+  background-color: var(--p-colorBackgroundDisabled);
+  border-color: var(--p-colorBackgroundDisabledDeemphasize05);
+  color: var(--colorTextSecondary);
+}
+
+.PickerItem--disabled:hover, .p-PickerItem--disabledHovered {
+  background-color: var(--p-colorBackgroundDisabled);
+  border-color: var(--p-colorBackgroundDisabledDeemphasize05);
+  color: var(--colorTextSecondary);
+}
+
+.SecondaryLink:focus-visible {
+  outline: var(--focusOutline);
+  box-shadow: var(--focusBoxShadow);
+}
+
+.Switch:focus-visible {
+  outline: var(--focusOutline);
+  box-shadow: var(--focusBoxShadow);
+}
+
+.Tab:hover {
+  color: var(--colorText);
+}
+
+.Tab:focus {
+  outline: var(--focusOutline);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02), var(--focusBoxShadow);
+  border-color: var(--colorPrimary);
+}
+
+.Tab--selected:focus {
+  border-color: var(--p-colorPrimary);
+  box-shadow: var(--focusBoxShadow), 0 0 0 1px var(--colorPrimary);
+}
+
+.Tab--selected:hover {
+  color: var(--colorPrimary);
+}
+
+.TermsLink:focus-visible {
+  outline: var(--focusOutline);
+  box-shadow: var(--focusBoxShadow);
+}
+
+.AccordionItem:hover, .p-AccordionItem--hovered {
+  color: var(--colorText);
+}
+
+.AccordionItem:focus-visible, .p-AccordionItem--focused {
+  outline: var(--focusOutline);
+  border-color: var(--colorPrimary);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02), var(--focusBoxShadow);
+}
+
+.AccordionItem--selected:focus-visible {
+  box-shadow: var(--focusBoxShadow), 0 0 0 1px var(--colorPrimary);
+}
+
+.AccordionItem--selected:hover, .p-AccordionItem--selectedHovered {
+  color: var(--colorPrimary);
+}
+
+.ToggleItem:focus, .p-ToggleItem--focused {
+  outline: var(--focusOutline);
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.03), 0px 3px 6px rgba(0, 0, 0, 0.02), var(--focusBoxShadow);
+  border-color: var(--colorPrimary);
+}
+
+.ToggleItem:hover {
+  background-color: var(--p-colorBackgroundDeemphasize03);
+  border-color: var(--p-colorBackgroundDeemphasize15);
+}
+
+.ToggleItem:hover:focus, .p-ToggleItem--focused:hover {
+  border-color: var(--p-colorPrimaryAlpha50);
+}
+
+.ToggleItem--selected {
+  border-color: var(--colorPrimary);
+  box-shadow: 0 0 0 1px var(--colorPrimary);
+}
+
+.ToggleItem--selected:focus, .p-ToggleItem--selectedFocused {
+  box-shadow: var(--focusBoxShadow), 0 0 0 1px var(--colorPrimary);
+}
+
+.ToggleItem--selected:hover {
+  background-color: var(--colorBackground);
+  border-color: var(--colorPrimary);
+}</style><style>
+:root {
+  --c-inputPaddingTop: 12px;
+  --c-inputPaddingRight: 12px;
+  --c-inputPaddingBottom: 12px;
+  --c-inputPaddingLeft: 12px;
+  --c-inputBorderTopWidth: 1px;
+  --c-inputBorderRightWidth: 1px;
+  --c-inputBorderBottomWidth: 1px;
+  --c-inputBorderLeftWidth: 1px;
+  --c-inputColorScheme: light;
+  --c-inputDividerWidth: 1px;
+  --c-inputDividerBackgroundColor: rgb(230, 230, 230);
+  --c-inputBorderTopLeftRadius: 5px;
+  --c-inputBorderTopRightRadius: 5px;
+  --c-inputBorderBottomRightRadius: 5px;
+  --c-inputBorderBottomLeftRadius: 5px;
+  --c-inputFontSize: 16px;
+  --c-inputFontColor: rgb(48, 49, 61);
+  --c-inputHeight: auto;
+  --c-inputSelectOptionBackgroundColor: rgb(255, 255, 255);
+  --c-inputSelectOptionTextColor: rgb(48, 49, 61);
+  --c-inputBoxShadow: rgba(0, 0, 0, 0.03) 0px 1px 1px 0px, rgba(0, 0, 0, 0.02) 0px 3px 6px 0px;
+  --c-blockPaddingTop: 12px;
+  --c-blockPaddingRight: 12px;
+  --c-blockPaddingBottom: 12px;
+  --c-blockPaddingLeft: 12px;
+  --c-blockBackgroundColor: rgb(255, 255, 255);
+  --c-blockDividerWidth: 1px;
+  --c-blockDividerBackgroundColor: rgb(230, 230, 230);
+  --c-dropdownDividerWidth: 1px;
+  --c-dropdownDividerBackgroundColor: rgb(230, 230, 230);
+  --c-dropdownItemBackgroundColor: rgb(255, 255, 255);
+  --c-pickerItemPaddingTop: 12px;
+  --c-pickerItemPaddingRight: 12px;
+  --c-pickerItemPaddingBottom: 12px;
+  --c-pickerItemPaddingLeft: 12px;
+  --c-pickerItemBorderBottomWidth: 1px;
+  --c-pickerItemBackgroundColor: rgb(255, 255, 255);
+  --c-pickerItemHoveredBackgroundColor: rgb(247, 247, 247);
+  --c-pickerItemFocusedBackgroundColor: rgb(255, 255, 255);
+  --c-pickerItemSelectedBackgroundColor: rgb(255, 255, 255);
+  --c-pickerItemSelectedHoveredBackgroundColor: rgb(255, 255, 255);
+  --c-pickerItemHighlightBackgroundColor: rgb(255, 255, 255);
+  --c-pickerItemHighlightHoveredBackgroundColor: rgb(247, 247, 247);
+  --c-pickerItemHighlightFocusedBackgroundColor: rgb(255, 255, 255);
+  --c-pickerItemDisabledBackgroundColor: rgb(242, 242, 242);
+  --c-pickerItemDisabledHoveredBackgroundColor: rgb(242, 242, 242);
+  --c-pickerItemDisabledFocusedBackgroundColor: rgb(242, 242, 242);
+  --c-pickerItemTransitionDelay: 0s, 0s, 0s, 0s;
+  --c-pickerItemTransitionDuration: 0.15s, 0.15s, 0.15s, 0.15s;
+  --c-pickerItemTransitionProperty: background, box-shadow, border, color;
+  --c-pickerItemTransitionTimingFunction: ease, ease, ease, ease;
+  --c-actionPaddingTop: 4px;
+  --c-actionPaddingRight: 6px;
+  --c-actionPaddingBottom: 4px;
+  --c-actionPaddingLeft: 6px;
+  --c-labelRestingFontSize: 16px;
+  --c-labelFloatingHeight: auto;
+  --c-labelFloatingTransform: translateY(13px) scale(NaN);
+  --c-labelRestingTransform: translateY(NaNpx) scale(1);
+  --c-inputFloatingPaddingTop: NaNpx;
+  --c-inputFloatingMarginLeft: 13px;
+  --c-inputFloatingMarginRight: 13px;
+  --c-acItemPaddingTop: 16px;
+  --c-acItemPaddingRight: 16px;
+  --c-acItemPaddingBottom: 16px;
+  --c-acItemPaddingLeft: 16px;
+  --c-acItemBorderTopWidth: 1px;
+  --c-acItemBorderRightWidth: 1px;
+  --c-acItemBorderBottomWidth: 1px;
+  --c-acItemBorderLeftWidth: 1px;
+  --c-acItemBorderWidth: 1px;
+  --c-acItemBorderColor: rgb(230, 230, 230);
+  --c-acItemBorderStyle: solid;
+  --c-acItemBorderRadius: 5px;
+  --c-acItemBorderTopLeftRadius: 5px;
+  --c-acItemBorderTopRightRadius: 5px;
+  --c-acItemBorderBottomRightRadius: 5px;
+  --c-acItemBorderBottomLeftRadius: 5px;
+  --c-acItemBackgroundColor: rgb(255, 255, 255);
+  --c-acItemColor: rgb(109, 110, 120);
+  --c-acBoxShadow: rgba(0, 0, 0, 0.03) 0px 1px 1px 0px, rgba(0, 0, 0, 0.02) 0px 3px 6px 0px;
+  --c-acOutline: rgb(109, 110, 120) none 0px;
+  --c-acItemFont: 600 14px / 16.1px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  --c-acItemHoveredBackgroundColor: rgb(255, 255, 255);
+  --c-acItemHoveredColor: rgb(48, 49, 61);
+  --c-acItemHoveredOutline: rgb(48, 49, 61) none 0px;
+  --c-acItemHoveredBorderColor: rgb(230, 230, 230);
+  --c-acItemFocusedBackgroundColor: rgb(255, 255, 255);
+  --c-acItemFocusedColor: rgb(109, 110, 120);
+  --c-acItemFocusedOutline: rgb(109, 110, 120) none 0px;
+  --c-acItemFocusedBoxShadow: rgba(0, 0, 0, 0.03) 0px 1px 1px 0px, rgba(0, 0, 0, 0.02) 0px 3px 6px 0px, rgba(5, 115, 225, 0.25) 0px 0px 0px 3px, rgba(0, 0, 0, 0.08) 0px 1px 1px 0px;
+  --c-acItemFocusedBorderColor: rgb(5, 112, 222);
+  --c-acItemSelectedBackgroundColor: rgb(255, 255, 255);
+  --c-acItemSelectedColor: rgb(5, 112, 222);
+  --c-acItemSelectedBorderColor: rgb(230, 230, 230);
+  --c-acItemSelectedHoveredBackgroundColor: rgb(255, 255, 255);
+  --c-acItemSelectedHoveredBorderColor: rgb(230, 230, 230);
+  --c-acItemSelectedHoveredColor: rgb(5, 112, 222);
+  --c-acItemSelectedBorderTopLeftRadius: 5px;
+  --c-acItemSelectedBorderTopRightRadius: 5px;
+  --c-acItemSelectedBorderBottomRightRadius: 5px;
+  --c-acItemSelectedBorderBottomLeftRadius: 5px;
+  --c-acSelectedAdjacentHoverZIndex: 2;
+  --c-radioIconOuterStrokeWidth: 18.75;
+  --c-radioIconOuterCheckedStrokeWidth: 18.75;
+  --c-toggleItemFontSize: 16px;
+  --p-pickerItemBackgroundColorDeemphasize03: rgb(247, 247, 247);
+  --p-pickerItemBackgroundColorDeemphasize05: rgb(242, 242, 242);
+}
+  
+
+.Input:-webkit-autofill:not(.p-Input--delayAutofillStyles) {
+  -webkit-text-fill-color: rgb(48, 49, 61);
+  box-shadow: rgba(0, 0, 0, 0.03) 0px 1px 1px 0px, rgba(0, 0, 0, 0.02) 0px 3px 6px 0px,0 0 0 100px rgb(255, 255, 255) inset !important;
+  transition: none !important;
+}
+
+.Input:-webkit-autofill:hover:not(.p-Input--delayAutofillStyles) {
+  -webkit-text-fill-color: rgb(48, 49, 61);
+  box-shadow: rgba(0, 0, 0, 0.03) 0px 1px 1px 0px, rgba(0, 0, 0, 0.02) 0px 3px 6px 0px,0 0 0 100px rgb(255, 255, 255) inset !important;
+}
+
+.Input:-webkit-autofill:focus:not(.p-Input--delayAutofillStyles) {
+  -webkit-text-fill-color: rgb(48, 49, 61);
+  box-shadow: rgba(0, 0, 0, 0.03) 0px 1px 1px 0px, rgba(0, 0, 0, 0.02) 0px 3px 6px 0px, rgba(5, 115, 225, 0.25) 0px 0px 0px 3px, rgba(0, 0, 0, 0.08) 0px 1px 1px 0px,0 0 0 100px rgb(255, 255, 255) inset !important;
+}
+
+.Input[data-com-onepassword-filled]:not(.p-Input--delayAutofillStyles) {
+  box-shadow: rgba(0, 0, 0, 0.03) 0px 1px 1px 0px, rgba(0, 0, 0, 0.02) 0px 3px 6px 0px,0 0 0 100px rgb(255, 255, 255) inset !important;
+  transition: none !important;
+}
+
+.Input[data-com-onepassword-filled]:hover:not(.p-Input--delayAutofillStyles) {
+  box-shadow: rgba(0, 0, 0, 0.03) 0px 1px 1px 0px, rgba(0, 0, 0, 0.02) 0px 3px 6px 0px,0 0 0 100px rgb(255, 255, 255) inset !important;
+}
+
+.Input[data-com-onepassword-filled]:focus:not(.p-Input--delayAutofillStyles) {
+  box-shadow: rgba(0, 0, 0, 0.03) 0px 1px 1px 0px, rgba(0, 0, 0, 0.02) 0px 3px 6px 0px, rgba(5, 115, 225, 0.25) 0px 0px 0px 3px, rgba(0, 0, 0, 0.08) 0px 1px 1px 0px,0 0 0 100px rgb(255, 255, 255) inset !important;
+}</style></head><body><div id="root"><div class="p-HeightObserverProvider"><div class="p-HeightObserverProvider-container"><div class="p-PaymentElement de7zKgf4__p-Root p-Locale-en p-Animatable p-LTR"><div class="FadeWrapper"><div class="Fade"><div class="Fade-item"><div data-is-collapsed="false" data-selected-payment-form="card" data-testid="payment-accordion-wrapper"><div class="p-Accordion p-Accordion--spaced"><div class="AccordionItem p-AccordionItem p-AccordionItem--selected AccordionItem--selected"><div class="p-AccordionButton c-AccordionNegateSpacingHorizontal c-AccordionNegateBorderVertical p-AccordionButton--alignCenter" role="button" tabindex="0" data-value="card" aria-expanded="true" aria-disabled="false"><div class="p-AccordionButtonContent"><div class="p-PaymentAccordionButtonView"><div class="p-PaymentAccordionButtonIconContainer p-PaymentAccordionButtonIconContainer--start"><svg class="p-Icon p-Icon--card Icon p-Icon--md TabIcon p-PaymentAccordionButtonIcon TabIcon--selected" role="presentation" fill="var(--colorIcon)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2H0zm0 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6H0zm3 5a1 1 0 0 1 1-1h1a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1z" clip-rule="evenodd"></path></svg></div><div class="p-PaymentAccordionButtonText"><div class="p-HeightObserver" style="height: auto;"><div>Card</div></div></div></div></div></div><div class="AnimateSinglePresence p-AccordionPanel" id="card"><div class="AnimateSinglePresenceItem"><div class="p-AccordionPanelContents"><form><div><div><div class="p-Grid p-CardForm"><div class="p-GridCell p-GridCell--12 p-GridCell--xs12 p-GridCell--md6 p-GridCell--lg6 p-FieldsetCell"><div data-field="number" class="p-Field"><label class="p-FieldLabel Label Label--empty" for="payment-numberInput">Card number<span class="FadeWrapper"></span></label><div><div class="p-CardNumberInput"><div class="p-Input"><input dir="ltr" type="text" inputmode="numeric" name="number" id="payment-numberInput" placeholder="1234 1234 1234 1234" autocomplete="cc-number" aria-invalid="false" aria-describedby="Field-numberError knownCardBrandDesc cardBrandIconsDesc progressiveCursorAnnouncement" aria-required="true" class="p-Input-input p-Fieldset-input Input p-CardNumberInput-input Input--empty p-Input-input--textRight" value="" style="padding-right: 12px;"></div><div class="p-CardBrandChoice Input p-CardBrandChoice--disabled"><div class="p-CardBrandChoice-iconWrapper"><svg class="p-Icon p-Icon--unknownCardIcon Icon p-Icon--md p-CardBrandIcon" width="30" height="20" viewBox="0 0 30 20" fill="var(--colorIcon)" role="presentation" xmlns="http://www.w3.org/2000/svg"><g opacity=".74"><path d="M26 18.5V20H4v-1.5h22Zm2.5-2.5V4A2.5 2.5 0 0 0 26 1.5H4A2.5 2.5 0 0 0 1.5 4v12A2.5 2.5 0 0 0 4 18.5V20l-.206-.005a4 4 0 0 1-3.79-3.789L0 16V4A4 4 0 0 1 3.794.005L4 0h22l.206.005A4 4 0 0 1 30 4v12l-.005.206a4 4 0 0 1-3.789 3.79L26 20v-1.5a2.5 2.5 0 0 0 2.5-2.5Z"></path><path d="M4 7a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7Zm0 8a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2H5a1 1 0 0 1-1-1Z"></path></g></svg><svg class="p-Icon p-Icon--chevronDown Icon p-Icon--md p-CardBrandChoice-chevron" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="var(--colorIconChevronDown)" role="presentation" focusable="false"><path d="M13.591 5.293a1 1 0 0 1 1.416 1.416l-6.3 6.3a1 1 0 0 1-1.414 0l-6.3-6.3A1 1 0 0 1 2.41 5.293L8 10.884z"></path></svg></div><select name="network" id="payment-networkInput" placeholder="" aria-invalid="false" class="p-CardBrandChoice-select Input" aria-label="Card network"><option disabled="" value="unknown">Select card brand (optional)</option></select></div><div class="p-CardIcons Input"><div style="position: relative;"><div class="p-CardBrandIcons p-CardBrandIcons--hidden" aria-describedby="cardBrandIconsDesc"><p id="cardBrandIconsDesc" class="u-visually-hidden">Supported cards include Mastercard, Visa, and American Express.</p><div class="p-CardBrandIcons-item p-CardBrandIcons-more" data-testid="mastercard,visa,amex"><svg viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg" role="presentation" focusable="false" class="p-Logo p-Logo--md p-CardBrandIcon p-CardBrandIcon--visible"><rect fill="#252525" height="16" rx="2" width="24"></rect><circle cx="9" cy="8" fill="#eb001b" r="5"></circle><circle cx="15" cy="8" fill="#f79e1b" r="5"></circle><path d="M12 4c1.214.912 2 2.364 2 4s-.786 3.088-2 4c-1.214-.912-2-2.364-2-4s.786-3.088 2-4z" fill="#ff5f00"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="16" fill="none" viewBox="0 0 24 16" class="p-Logo p-Logo--md p-CardBrandIcon"><g clip-path="url(#clip0_4934_35103)"><path fill="#00579f" d="M22 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h20a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2"></path><path fill="#fff" d="M10.367 10.91H8.85l.949-5.802h1.517zm5.501-5.66a3.8 3.8 0 0 0-1.36-.247c-1.5 0-2.555.79-2.561 1.92-.013.833.755 1.296 1.33 1.574.587.284.786.469.786.722-.006.389-.474.568-.91.568-.607 0-.931-.092-1.425-.309l-.2-.092-.212 1.302c.356.16 1.012.303 1.692.309 1.593 0 2.63-.778 2.642-1.982.006-.66-.4-1.166-1.274-1.58-.53-.265-.856-.444-.856-.716.006-.247.275-.5.874-.5.493-.012.856.105 1.13.222l.138.062z"></path><path fill="#fff" fill-rule="evenodd" d="M18.584 5.108h1.174l1.224 5.802h-1.405l-.18-.87h-1.95c-.055.154-.318.87-.318.87h-1.592l2.254-5.32c.156-.377.431-.482.793-.482m-.093 2.124-.606 1.623h1.261c-.062-.29-.35-1.679-.35-1.679l-.106-.5a31 31 0 0 1-.2.556" clip-rule="evenodd"></path><path fill="#fff" d="M7.582 5.108 6.096 9.065l-.162-.803c-.275-.926-1.136-1.931-2.098-2.432l1.361 5.074h1.605l2.385-5.796z"></path><path fill="#fff" d="M4.716 5.108H2.275l-.025.118c1.904.481 3.166 1.641 3.684 3.036l-.53-2.666c-.088-.37-.357-.475-.688-.488"></path></g><defs><clippath id="clip0_4934_35103"><path fill="#fff" d="M0 0h24v16H0z"></path></clippath></defs></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="16" fill="none" viewBox="0 0 24 16" class="p-Logo p-Logo--md p-CardBrandIcon"><g clip-path="url(#clip0_4934_35113)"><path fill="#0193ce" d="M22 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h20a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2"></path><path fill="#fff" d="m19.127 8.063 2.278-2.333h-3.037l-.823.883-.696-.883h-3.505v.63h3.252l.949 1.135L18.62 6.36h1.139l-1.646 1.703 1.646 1.575h-1.14l-1.075-1.133-.986 1.133h-3.215v.632h3.505l.696-.883.823.883h3.037z"></path><path fill="#fff" d="M14.19 9.009h1.9l.885-.946-.76-.946h-2.024v.63h1.772v.631H14.19z"></path><path fill="#fff" fill-rule="evenodd" d="m5.478 9.514-.262.756H2.595l2.228-4.54h2.102l.258.504V5.73h2.621l.525 1.261.524-1.261h2.49v4.54h-1.972v-.63l-.256.63H9.542l-.262-.63v.63H6.396l-.262-.756zm6.424.126h.782l.004-3.28h-1.31l-1.05 2.27L9.28 6.36H7.97v3.027L6.395 6.36H5.347L3.774 9.64h.918l.262-.757h1.704l.262.757h1.836V7.117l1.18 2.523h.786l1.18-2.523zM6.396 8.252l-.524-1.387-.656 1.387z" clip-rule="evenodd"></path></g><defs><clippath id="clip0_4934_35113"><path fill="#fff" d="M0 0h24v16H0z"></path></clippath></defs></svg></div></div><div class="p-CardKnownIcon"><div class="u-visually-hidden" id="knownCardBrandDesc"></div></div><div class="p-CardErrorIcon"><svg width="30" height="20" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" fill="var(--colorIconCardError)" role="presentation"><g clip-path="url(#clip0_184_11820)"><path opacity="0.74" d="M26.2061 0.00488281C28.3194 0.112115 30 1.85996 30 4V13.335L28.5 10.623V8H27.0488L25.9736 6.05664C25.744 5.64161 25.4595 5.2894 25.1367 5H28.5V4C28.5 2.61929 27.3807 1.5 26 1.5H4C2.61929 1.5 1.5 2.61929 1.5 4V5H19.8643C19.608 5.22972 19.3755 5.49872 19.1758 5.80762L19.0264 6.05664L17.9512 8H1.5V16C1.5 17.3807 2.61929 18.5 4 18.5H13.0371C13.1062 19.0302 13.2775 19.5408 13.5391 20H4L3.79395 19.9951C1.7488 19.8913 0.108652 18.2512 0.00488281 16.2061L0 16V4C0 1.85996 1.68056 0.112115 3.79395 0.00488281L4 0H26L26.2061 0.00488281Z"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M20.7762 7.0252C21.5325 5.65827 23.4673 5.65826 24.2235 7.0252L29.743 17.0027C30.4843 18.3434 29.5319 19.9995 28.0194 19.9998H16.9803C15.4679 19.9995 14.5155 18.3434 15.2567 17.0027L20.7762 7.0252ZM22.4999 15.4998C21.8095 15.4998 21.2499 16.0595 21.2499 16.7498C21.2499 17.4402 21.8095 17.9998 22.4999 17.9998C23.1902 17.9998 23.7499 17.4402 23.7499 16.7498C23.7499 16.0595 23.1902 15.4998 22.4999 15.4998ZM22.4999 8.99981C21.9476 8.99981 21.4999 9.44753 21.4999 9.99981V12.9998C21.4999 13.5521 21.9476 13.9998 22.4999 13.9998C23.0522 13.9998 23.4999 13.5521 23.4999 12.9998V9.99981C23.4999 9.44753 23.0522 8.99981 22.4999 8.99981Z"></path></g><defs><clippath id="clip0_184_11820"><rect width="30" height="20"></rect></clippath></defs></svg></div></div></div></div></div><div class="AnimateSinglePresence"></div></div></div><div class="p-GridCell p-GridCell--12 p-GridCell--xs6 p-GridCell--md3 p-GridCell--lg3 p-FieldsetCell"><div data-field="expiry" class="p-Field"><label class="p-FieldLabel Label Label--empty" for="payment-expiryInput">Expiration date<span class="FadeWrapper"></span><span class="u-visually-hidden"> MM / YY</span></label><div><div><div class="p-Input"><input dir="ltr" type="text" inputmode="numeric" name="expiry" id="payment-expiryInput" placeholder="MM / YY" autocomplete="cc-exp" aria-invalid="false" aria-describedby="Field-expiryError" aria-required="true" class="p-Input-input p-Fieldset-input Input Input--empty p-Input-input--textRight" value=""></div></div></div><div class="AnimateSinglePresence"></div></div></div><div class="p-GridCell p-GridCell--12 p-GridCell--xs6 p-GridCell--md3 p-GridCell--lg3 p-FieldsetCell"><div data-field="cvc" class="p-Field"><label class="p-FieldLabel Label Label--empty" for="payment-cvcInput">Security code<span class="FadeWrapper"></span></label><div><div class="p-CardCvcInput"><div class="p-Input"><input dir="ltr" type="text" inputmode="numeric" name="cvc" id="payment-cvcInput" placeholder="CVC" autocomplete="cc-csc" aria-invalid="false" aria-describedby="Field-cvcError cvcDesc" aria-required="true" class="p-Input-input p-Fieldset-input Input Input--empty p-Input-input--textRight" value="" style="padding-inline-end: 0px;"></div><div class="p-CardCvcIcons Input"><span id="cvcDesc" class="u-visually-hidden">3-digit code on back of card</span><div aria-hidden="true"></div></div></div></div><div class="AnimateSinglePresence"></div></div></div></div></div></div><button tabindex="-1" aria-hidden="true" name="hidden" type="submit" style="opacity: 0; pointer-events: none; height: 2px; width: 2px; position: absolute; top: -2px;"></button></form></div></div></div></div></div><div class="FadeWrapper"></div><div class="FadeWrapper"></div></div></div></div></div></div></div><div class="p-HeightObserverProvider-clone" aria-hidden="true"></div></div></div><div class="de7zKgf4__p-Root" tabindex="-1" aria-hidden="true" style="position: fixed; top: -999px; left: -999px; opacity: 0; visibility: hidden; pointer-events: none;"><input class="p-Input-input Input p-CardNumberInput-input" tabindex="-1" aria-hidden="true" style="visibility: hidden; pointer-events: none;"></div><div class="de7zKgf4__p-Root" tabindex="-1" aria-hidden="true" style="position: fixed; top: -999px; left: -999px; opacity: 0; visibility: hidden; pointer-events: none;"><input class="p-Input-input Input" tabindex="-1" aria-hidden="true" style="visibility: hidden; pointer-events: none;"></div><div class="de7zKgf4__p-Root" tabindex="-1" aria-hidden="true" style="position: fixed; top: -999px; left: -999px; opacity: 0; visibility: hidden; pointer-events: none;"><input class="p-Input-input Input" tabindex="-1" aria-hidden="true" style="visibility: hidden; pointer-events: none;"></div><span id="PING_IFRAME_FORM_DETECTION" style="display: none;"></span></body></html>

@@ -8,21 +8,32 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
-import { ExternalLink, Users, CalendarCheck, Mail, Bot, Zap } from "lucide-react";
+import { ExternalLink, Users, CalendarCheck, Mail, Bot, Zap, Eye } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
+import { useState } from "react";
+import { ImageViewer } from "./ImageViewer";
+import { EmbedViewer } from "./EmbedViewer";
+
+interface ShowcaseItem {
+  name: string;
+  description: string;
+  url?: string;
+  embedSrc?: string;
+  type: "image" | "iframe";
+}
 
 const showcaseItems = [
   {
     icon: Users,
-    title: "Lead Generation Funnel",
-    description: "Multi-step funnel that captures leads, qualifies them, and books appointments automatically.",
+    title: "Landing Page Designs",
+    description: "Strategic landing pages designed to attract visitors, capture leads, and guide users toward a single, clear goal.",
     preview: "Lead capture → Qualification → Booking",
   },
   {
     icon: CalendarCheck,
-    title: "Appointment Booking System",
-    description: "Seamless scheduling with automated reminders, confirmations, and no-show follow-ups.",
-    preview: "Calendar sync → Reminders → Follow-up",
+    title: "Funnel Designs",
+    description: "High-converting funnel designs for various industries and scenarios.",
+    preview: "Opt-in → Sales → Thank You",
   },
   {
     icon: Mail,
@@ -46,83 +57,86 @@ const showcaseItems = [
 
 const leadFunnels = [
   {
-    name: "Local Service Lead Funnel",
-    description: "Simple lead capture funnel optimized for local service businesses.",
-    url: "https://example.com/local-service-funnel",
+    name: "Dropshipping Free Guide",
+    description: "A complete guide funnel for dropshipping businesses.",
+    url: "/samples/Dropshipping%20Free%20Guide.html",
   },
   {
-    name: "Appointment Booking Funnel",
-    description:
-      "Multi-step funnel that qualifies leads and books appointments automatically.",
-    url: "https://example.com/appointment-booking-funnel",
+    name: "Hotel Luxury",
+    description: "Premium booking experience for luxury hotels.",
+    url: "/samples/Hotel%20Luxury.html",
   },
   {
-    name: "High-Ticket Consultation Funnel",
-    description: "Application-based funnel designed for high-ticket services.",
-    url: "https://example.com/high-ticket-consultation-funnel",
+    name: "Coworking Landing Page",
+    description: "Modern landing page for coworking spaces.",
+    url: "/samples/Coworking%20Landing%20Page.html",
   },
   {
-    name: "Webinar / Offer Funnel",
-    description: "Registration funnel with automated follow-ups and reminders.",
-    url: "https://example.com/webinar-offer-funnel",
-  },
-];
-
-const bookingSystems = [
-  {
-    name: "Standard Appointment Booking System",
-    description: "Calendar booking with automated confirmations and reminders.",
-    url: "https://example.com/standard-appointment-booking",
-  },
-  {
-    name: "No-Show Prevention System",
-    description:
-      "SMS and email reminders with automated follow-ups for missed appointments.",
-    url: "https://example.com/no-show-prevention-system",
-  },
-  {
-    name: "Team / Multi-Calendar Booking System",
-    description: "Round-robin or rule-based assignment for teams and sales reps.",
-    url: "https://example.com/team-multi-calendar-booking",
-  },
-  {
-    name: "Rebooking & Follow-Up System",
-    description:
-      "Post-appointment follow-ups, rebooking links, and review requests.",
-    url: "https://example.com/rebooking-follow-up-system",
+    name: "AI Image Prompting",
+    description: "Showcase of AI image generation capabilities.",
+    url: "/samples/%E2%9C%85%20AI%20Image%20Prompting.html",
   },
 ];
 
-const emailSmsSequences = [
+const funnelDesigns = [
   {
-    name: "Lead Nurture Sequence",
-    description:
-      "Email and SMS sequence designed to warm cold leads and drive conversions.",
-    url: "https://example.com/lead-nurture-sequence",
+    name: "Affiliate Webinar",
+    description: "Complete webinar registration and replay funnel.",
+    url: "/samples/Affiliate%20Webinar/Affiliate%20Webinar.html",
   },
   {
-    name: "Appointment Confirmation & Reminder",
-    description:
-      "Automated confirmations and reminders to reduce no-shows.",
-    url: "https://example.com/appointment-confirmation-reminder",
+    name: "Pest Control",
+    description: "Local service lead generation funnel for pest control.",
+    url: "/samples/Pest%20Control/Pest%20Control.html",
   },
   {
-    name: "Client Onboarding Sequence",
-    description:
-      "Welcome and onboarding messages to guide new clients.",
-    url: "https://example.com/client-onboarding-sequence",
+    name: "Travel Workshop",
+    description: "Workshop booking and checkout funnel for travel agencies.",
+    url: "/samples/Travel%20Workshop/Travel%20Workshop%20-%20Duplicate.html",
   },
   {
-    name: "No-Show Follow-Up Sequence",
-    description:
-      "Follow-ups for missed appointments with rebooking links.",
-    url: "https://example.com/no-show-follow-up-sequence",
+    name: "Sales Funnel",
+    description: "Long-form sales page funnel for digital products.",
+    url: "/samples/Sales%20Funnel/Sales.html",
+  },
+];
+
+const emailSmsSequences: ShowcaseItem[] = [
+  {
+    name: "Momentum",
+    description: "High-energy email campaign design for modern brands.",
+    url: "/email-samples/Momentum.jpg",
+    type: "image",
   },
   {
-    name: "Reactivation / Win-Back Campaign",
-    description:
-      "Time-based reactivation sequence for old or inactive leads.",
-    url: "https://example.com/reactivation-win-back-campaign",
+    name: "Monexa",
+    description: "Professional financial and corporate communication template.",
+    url: "/email-samples/Monexa.jpg",
+    type: "image",
+  },
+  {
+    name: "Monterrra",
+    description: "Nature-inspired design perfect for real estate or lifestyle brands.",
+    url: "/email-samples/Monterrra.jpg",
+    type: "image",
+  },
+  {
+    name: "PodHubs",
+    description: "Engaging newsletter template for podcasts and content creators.",
+    url: "/email-samples/PodHubs.jpg",
+    type: "image",
+  },
+  {
+    name: "Partnering to scale link building",
+    description: "Email template for link building partnerships.",
+    embedSrc: "https://hunter.io/templates/embed/1356",
+    type: "iframe",
+  },
+  {
+    name: "Exciting Collaboration Ahead",
+    description: "Email template for content collaboration.",
+    embedSrc: "https://hunter.io/templates/embed/1353",
+    type: "iframe",
   },
 ];
 
@@ -178,6 +192,8 @@ const n8nWorkflows = [
 
 const ShowcaseSection = () => {
   const { ref, isVisible } = useScrollAnimation({ threshold: 0.1 });
+  const [selectedImage, setSelectedImage] = useState<{ src: string; alt: string } | null>(null);
+  const [selectedEmbed, setSelectedEmbed] = useState<{ src: string; title: string } | null>(null);
 
   return (
     <section 
@@ -192,7 +208,7 @@ const ShowcaseSection = () => {
             Portfolio
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 text-foreground">
-            Funnel & Automation Showcase
+            Landing Page Designs
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             Real examples of systems I build for businesses just like yours.
@@ -248,17 +264,17 @@ const ShowcaseSection = () => {
               </Card>
             );
 
-            if (item.title === "Lead Generation Funnel") {
+            if (item.title === "Landing Page Designs") {
               return (
                 <Dialog key={item.title}>
                   <DialogTrigger asChild>{card}</DialogTrigger>
                   <DialogContent className="sm:max-w-2xl border-primary/30 bg-gradient-to-br from-background via-background to-background/95">
                     <DialogHeader>
                       <DialogTitle className="text-2xl font-bold">
-                        Lead Generation Funnel Designs
+                        Landing Page Designs
                       </DialogTitle>
                       <DialogDescription className="text-base">
-                        Sample funnels built inside Go High Level (demo previews).
+                        Strategic landing pages designed to attract visitors and capture leads.
                       </DialogDescription>
                     </DialogHeader>
 
@@ -299,23 +315,22 @@ const ShowcaseSection = () => {
               );
             }
 
-            if (item.title === "Appointment Booking System") {
+            if (item.title === "Funnel Designs") {
               return (
                 <Dialog key={item.title}>
                   <DialogTrigger asChild>{card}</DialogTrigger>
                   <DialogContent className="sm:max-w-2xl border-primary/30 bg-gradient-to-br from-background via-background to-background/95">
                     <DialogHeader>
                       <DialogTitle className="text-2xl font-bold">
-                        Appointment Booking Automation Systems
+                        Funnel Designs
                       </DialogTitle>
                       <DialogDescription className="text-base">
-                        Booking systems built inside Go High Level to reduce no-shows and increase
-                        show-up rates.
+                        High-converting funnel templates designed for various industries.
                       </DialogDescription>
                     </DialogHeader>
 
                     <div className="mt-4 grid gap-4 md:grid-cols-2">
-                      {bookingSystems.map((system) => (
+                      {funnelDesigns.map((system) => (
                         <div
                           key={system.name}
                           className="rounded-lg border border-border/70 bg-card/70 p-4 flex flex-col justify-between gap-3"
@@ -339,7 +354,7 @@ const ShowcaseSection = () => {
                               target="_blank"
                               rel="noopener noreferrer"
                             >
-                              View System
+                              View Funnel
                               <ExternalLink className="ml-2 h-3 w-3" />
                             </a>
                           </Button>
@@ -358,10 +373,10 @@ const ShowcaseSection = () => {
                   <DialogContent className="sm:max-w-2xl border-primary/30 bg-gradient-to-br from-background via-background to-background/95">
                     <DialogHeader>
                       <DialogTitle className="text-2xl font-bold">
-                        Email &amp; SMS Automation Sequences
+                        Email &amp; SMS Templates
                       </DialogTitle>
                       <DialogDescription className="text-base">
-                        Proven communication sequences built inside Go High Level.
+                        High-converting email and SMS designs for various industries.
                       </DialogDescription>
                     </DialogHeader>
 
@@ -380,20 +395,20 @@ const ShowcaseSection = () => {
                             </p>
                           </div>
                           <Button
-                            asChild
-                            variant="outline"
-                            size="sm"
-                            className="justify-between text-xs"
-                          >
-                            <a
-                              href={sequence.url}
-                              target="_blank"
-                              rel="noopener noreferrer"
+                              variant="outline"
+                              size="sm"
+                              className="justify-between text-xs cursor-pointer"
+                              onClick={() => {
+                                if (sequence.type === "image" && sequence.url) {
+                                  setSelectedImage({ src: sequence.url, alt: sequence.name });
+                                } else if (sequence.type === "iframe" && sequence.embedSrc) {
+                                  setSelectedEmbed({ src: sequence.embedSrc, title: sequence.name });
+                                }
+                              }}
                             >
                               View Sample
-                              <ExternalLink className="ml-2 h-3 w-3" />
-                            </a>
-                          </Button>
+                              <Eye className="ml-2 h-3 w-3" />
+                            </Button>
                         </div>
                       ))}
                     </div>
@@ -508,6 +523,18 @@ const ShowcaseSection = () => {
           })}
         </div>
       </div>
+      <ImageViewer
+        isOpen={!!selectedImage}
+        onClose={() => setSelectedImage(null)}
+        src={selectedImage?.src || ""}
+        alt={selectedImage?.alt || ""}
+      />
+      <EmbedViewer
+        isOpen={!!selectedEmbed}
+        onClose={() => setSelectedEmbed(null)}
+        src={selectedEmbed?.src || ""}
+        title={selectedEmbed?.title || ""}
+      />
     </section>
   );
 };
